@@ -1,0 +1,54 @@
+# 💰 Expense Tracker
+
+An easy-to-use **Expense Tracker Web App** built using **HTML, CSS, JavaScript, and Chart.js**.  
+This app helps users manage income and expenses, view summaries, filter by category, visualize spending with charts, and export/import data.
+
+---
+
+## 🚀 Features
+
+✅ Add Transactions with:
+- Date  
+- Description  
+- Amount  
+- Category (Food, Transportation, Entertainment, Other)  
+- Type (Income / Expense)
+
+✅ Manage Transactions  
+- Edit / Delete transactions  
+- Filter transactions by category  
+
+✅ Financial Summary  
+- Total Income  
+- Total Expenses  
+- Net Income  
+
+✅ Visualization  
+- Interactive **Pie Chart** showing expense distribution by category  
+
+✅ Data Handling  
+- Data stored in **Local Storage** (persists after reload)  
+- **Export** transactions as JSON file  
+- **Import** transactions from JSON file  
+
+✅ Responsive UI  
+- Simple and clean design  
+- Mobile-friendly  
+
+---
+
+## 🛠️ Technologies Used
+
+- **HTML5** – Structure  
+- **CSS3** – Styling  
+- **JavaScript (ES6)** – Logic & functionality  
+- **Chart.js** – Data visualization  
+
+---
+
+## 📂 Project Structure
+expense-tracker/
+├── index.html # Main HTML file
+├── style.css # Stylesheet
+├── script.js # App logic
+└── README.md # Project documentation
